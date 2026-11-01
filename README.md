@@ -39,6 +39,8 @@ Aquí tienes el acordeón no oficial de la certificación **AI-901 Microsoft Cer
 
 - **[¿Vienes de cero? Empieza por el Onboarding: qué instalar y qué conceptos saber](/docs/parte1/modulo1/tema1.md)**
 
+- **[¿Nunca has usado Markdown? Guía de Markdown desde cero para leer y escribir este acordeón](/docs/guia-markdown.md)**
+
 > [!NOTE]
 > Si hay algo que esté desactualizado o incorrecto házmelo saber en los issues o dando un PR
 
